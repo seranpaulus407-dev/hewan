@@ -7,6 +7,6 @@ class Anjing extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MenuScaffold(content: Center(child: Text("Ini Halaman Anjing")));
+    return MenuScaffold(content: Center(child:Image.asset ("gambar/anjing4.jpg")));
   }
 }
